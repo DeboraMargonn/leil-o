@@ -1,0 +1,35 @@
+[
+    {
+        "leilao_id": "L123",
+        "produto": "Notebook Dell",
+        "maior_lance": 1800.0,
+        "vencedor_atual": "user_010",
+        "status": "ativo",
+        "bids": [
+            {
+                "usuario_id": "user_010",
+                "valor": 1600.0,
+                "data": "2025-11-11T00:30:58.637067"
+            },
+            {
+                "usuario_id": "user_010",
+                "valor": 1800.0,
+                "data": "2025-11-11T00:48:53.359657"
+            }
+        ]
+    },
+    {
+        "leilao_id": "L456",
+        "produto": "iPhone 16 Pro",
+        "maior_lance": 5100.0,
+        "vencedor_atual": "user_010",
+        "status": "ativo",
+        "bids": [
+            {
+                "usuario_id": "user_010",
+                "valor": 5100.0,
+                "data": "2025-11-11T00:48:03.245298"
+            }
+        ]
+    }
+]
